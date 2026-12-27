@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en" data-look="soft"><head><meta charset="utf-8"><title>Collabrix</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="collabrix" content="%TOKEN%">
+<link rel="icon" href="/logo.svg"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header id="top"><a class="logo" href="#team"><img src="/logo.svg" alt="" width="36" height="36">Collabrix</a><nav id="nav" aria-label="Pages"></nav></header>
+<div id="col"><div id="bar"><form id="say" hidden><div><button type="button" id="mic" aria-label="Speak a change"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+<label for="words" class="hide">Change the roadmap</label><input id="words" autocomplete="off"><button type="button" id="shot" aria-label="Add a screenshot" title="Add a screenshot, or paste one"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 16l5-5 4 4 3-3 4 4"/><circle cx="15.5" cy="9.5" r="1.3"/></svg></button><input type="file" id="shotfile" accept="image/png,image/jpeg,image/webp" hidden><button class="go">Check</button></div></form>
+<button type="button" id="sync" class="plain tiny" title="Get the latest work from GitHub now" hidden>Sync</button><button type="button" id="who" hidden></button><button type="button" id="help" aria-label="Open the guide" title="Ask Adya"><img src="/guide.svg" alt="" width="40" height="40"></button></div>
+<p id="note" role="status" hidden></p>
+<main id="view" tabindex="-1"><p class="wait">Opening Collabrix…</p></main></div>
+<dialog id="box"><form method="dialog"><h2 id="boxt"></h2><div id="boxb"></div><p id="boxe" class="bad" role="alert"></p><menu><button value="no" class="plain">Cancel</button><button value="yes" id="boxy" class="go">Save</button></menu></form></dialog>
+<div id="guide" role="dialog" aria-labelledby="gt" hidden><img src="/guide.svg" alt="Adya, your guide"><div><h2 id="gt"></h2><p id="gp"></p><small id="gs"></small><menu><button type="button" class="plain" id="gx">Skip</button><button type="button" class="plain" id="gb">Back</button><button type="button" class="go" id="gn">Next</button></menu><label id="gvl"><input type="checkbox" id="gv"> Read it aloud</label></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script></body></html>
